@@ -1,0 +1,9 @@
+[
+  {
+    "original_sha256": "967e455eb334c50c37c213663dd805c78ddbf530f46c47c3ab16931541927f7c",
+    "patched_sha256": "e021a56e4faba0f102de7272b9f73b13ffa67238264360d8929e141676fe22d5",
+    "replacements": 30,
+    "size": 223221400,
+    "version": "2.39.0-windows-x64"
+  }
+]
